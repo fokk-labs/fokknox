@@ -1,20 +1,16 @@
-﻿<img width="1254" height="1254" alt="550127be-b076-46a1-a41d-39488dc0e9e8" src="https://github.com/user-attachments/assets/d44ccc57-0e48-4db9-b497-cbec324ce944" />
+﻿<div align="center">
 
- 
- <div align="center">
-
-<img src="assets/fokknox-logo.jpg" width="110" alt="FokkNox Logo" style="border-radius:22px;" />
+<img src="assets/fokknox-logo.jpg" width="96" alt="FokkNox" />
 
 # FokkNox Browser
 
-**Fast, private, AI-native browsing for Android and Desktop â€” built with native adblocking, encrypted DNS/Mesh routing, and zero telemetry.**
+A fast, private browser for Android and Desktop with built-in adblocking, encrypted Mesh routing, and an on-page AI assistant.
 
-[![Latest Release](https://img.shields.io/github/v/release/fokk-labs/fokknox?style=for-the-badge&color=38BDF8&label=Latest%20Release)](https://github.com/fokk-labs/fokknox/releases/latest)
-[![Platform Android](https://img.shields.io/badge/Android-8.0%2B-34D399?style=for-the-badge&logo=android&logoColor=white)](https://github.com/fokk-labs/fokknox/releases/latest)
-[![Platform Desktop](https://img.shields.io/badge/Desktop-Win%20%7C%20Linux%20%7C%20macOS-818CF8?style=for-the-badge)](https://github.com/fokk-labs/fokknox/releases/latest)
-[![Zero Telemetry](https://img.shields.io/badge/Telemetry-Zero%20Logs-10B981?style=for-the-badge)](#privacy--security)
+[![Latest Release](https://img.shields.io/github/v/release/fokk-labs/fokknox?style=flat-square&color=38BDF8&label=Release)](https://github.com/fokk-labs/fokknox/releases/latest)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-34D399?style=flat-square)](https://github.com/fokk-labs/fokknox/releases/latest)
+[![Desktop](https://img.shields.io/badge/Desktop-Win%20%7C%20Linux%20%7C%20macOS-818CF8?style=flat-square)](https://github.com/fokk-labs/fokknox/releases/latest)
 
-[Download Latest Release](https://github.com/fokk-labs/fokknox/releases/latest) Â· [All Features](FEATURES.md) Â· [Privacy Policy](PRIVACY.md) Â· [Security](SECURITY.md) Â· [Report a Bug](https://github.com/fokk-labs/fokknox/issues/new/choose)
+[Download](https://github.com/fokk-labs/fokknox/releases/latest) · [Features](FEATURES.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Report a Bug](https://github.com/fokk-labs/fokknox/issues/new/choose)
 
 </div>
 
@@ -22,83 +18,43 @@
 
 ## Downloads
 
-| Platform | Package | Target | Download |
-| :--- | :--- | :--- | :--- |
-| **Android** | Signed Release APK (R8 Hardened) | Android 8.0+ (ARM64 / ARMv7 / x86_64) | [Download APK](https://github.com/fokk-labs/fokknox/releases/latest) |
-| **Windows** | Portable & Zip | Windows 10 / 11 (64-bit) | [Download Windows](https://github.com/fokk-labs/fokknox/releases/latest) |
-| **Linux** | `.AppImage` & `.deb` | Ubuntu / Debian / Universal Linux | [Download Linux](https://github.com/fokk-labs/fokknox/releases/latest) |
-| **macOS** | `.zip` Bundle | macOS 11+ (Intel & Apple Silicon) | [Download macOS](https://github.com/fokk-labs/fokknox/releases/latest) |
+| Platform | Format | Download |
+| :--- | :--- | :--- |
+| **Android** | APK (Android 8.0+) | [Latest Release](https://github.com/fokk-labs/fokknox/releases/latest) |
+| **Windows** | Portable & Zip (64-bit) | [Latest Release](https://github.com/fokk-labs/fokknox/releases/latest) |
+| **Linux** | `.AppImage` & `.deb` | [Latest Release](https://github.com/fokk-labs/fokknox/releases/latest) |
+| **macOS** | `.zip` (Intel & Apple Silicon) | [Latest Release](https://github.com/fokk-labs/fokknox/releases/latest) |
 
 ---
 
-## Why FokkNox?
+## What's Inside
 
-FokkNox is engineered from the ground up for users who want **desktop-class power and real privacy** without tracking, bloat, or cloud accounts:
+* **Ad & Tracker Blocking:** Powered by Brave's `adblock-rust` engine with EasyList filters, video preroll ad blocking, and clean link sharing that strips tracking parameters.
+* **Fokk Mesh:** Includes free **Smart-Cloak** (encrypted DoH + TLS SNI protection at full speed) and optional Pro **Dual-Hop** routing, country switching, per-site rules, and device-wide protection.
+* **Fokk AI:** Summarize pages or YouTube videos, compare multiple open tabs side-by-side, extract pricing/specs/action items, or highlight any text on a page and tap **Ask Fokk AI**.
+* **Everyday Tools:** Background audio playback, offline Listen Later TTS queue, Live Sports floating score bar, Price/Change page watcher, userscripts, biometric Sovereign Vault, and a full-screen download manager.
 
-### 1. Fokk AI (Multi-Tab & Live Page Intelligence)
-* **Compare Open Tabs (Multi-Tab Synthesis):** Analyze and compare 2â€“5 open tabs or an entire Tab Group side-by-side.
-* **Smart Page Extraction:** One-tap structured extraction of **Pricing**, **Specs**, **Dates**, and **Action Items**.
-* **Ask Fokk AI on Any Selection:** Highlight text on any webpage and tap **Ask Fokk AI** directly from the floating selection bar.
-* **Citation Trust Badges:** Cross-source verification with domain reputation & primary-source indicators.
-* **YouTube & Article Summaries + Voice:** Instant summaries, follow-ups, and spoken playback.
-
-### 2. Fokk Mesh (Smart-Cloak & Dual-Hop Privacy)
-* **Smart-Cloak (Free):** Encrypted DNS-over-HTTPS (DoH) + TLS SNI protection at full native browsing speed.
-* **Dual-Hop Mesh (Pro):** IP-masking multi-hop relay routing, country switching, **Oblivious Edge**, and **Home-Base** personal PC relay.
-* **Per-Site & Per-Tab Control:** Persistent **Bypass Mesh for Site** (Free), **Pin Country for Site** (Pro), **Bypass Mesh on This Tab** (Pro), and **Bypass Mesh for Search** (Free).
-* **Live Circuit Telemetry & Kill Switch:** Real-time latency measurement, one-tap **Rotate Circuit**, automatic failover, and **Verify Exit IP** diagnostics.
-* **Device-Wide Mesh (Pro):** Extend tracker/DNS protection and encrypted routing across all apps on Android.
-
-### 3. Native Shield & Adblocking
-* **Brave `adblock-rust` Native Engine:** High-speed Rust filter matching with EasyList, privacy lists, and regional filters.
-* **Video & YouTube Ad Neutralization:** Instant preroll ad defusing and optional SponsorBlock auto-skip.
-* **Clean Link Sharing:** Automatically strips tracking parameters (`utm_*`, `fbclid`, `gclid`, etc.) when copying or sharing links.
-
-### 4. Media, Productivity & Vault
-* **Background Audio & MediaStyle Controls:** Smooth background playback with lockscreen/notification controls.
-* **Listen Later Queue:** Save articles offline and listen to them back-to-back like a podcast with screen-off TTS playback.
-* **Live Sports Floating Pin Bar:** Pin live Football and Cricket scores to a compact floating pill while browsing other tabs.
-* **Price & Change Watcher:** Watch any product, ticket, or news page for updates and receive notifications.
-* **Userscripts & Curated Script Store:** Install one-tap userscripts with per-site toggles.
-* **Sovereign Vault & Biometric Lock:** Biometric-gated autofill/2FA bridge and biometric lock for sensitive Tab Groups and Private Tabs.
-* **Full-Screen Downloads Manager & QR Scanner:** Resumable chunked downloads with live speed/ETA and built-in QR/barcode scanning.
+For the full breakdown, see [FEATURES.md](FEATURES.md).
 
 ---
 
-## Free vs. Pro Overview
+## Free vs. Pro
 
-| Capability | FokkNox Free | FokkNox Pro |
+| Feature | Free | Pro |
 | :--- | :---: | :---: |
-| Native `adblock-rust` Shield & Video Ad Defusing | Included | Included |
-| Fokk AI Page Summaries, Compare Tabs & Explain Selection | Included | Included |
-| **Smart-Cloak** (Encrypted DoH + TLS SNI at Full Speed) | Included | Included |
-| **Private Tabs Only**, **Bypass for Search**, **Per-Site Bypass** | Included | Included |
-| **Dual-Hop Mesh** IP Masking & Country Switching | â€” | Included |
-| **Oblivious Edge**, **Home-Base PC Relay** & Custom Proxy | â€” | Included |
-| **Per-Site Country Pinning**, **Per-Tab Bypass** & **Device-Wide Mesh** | â€” | Included |
-| YouTube SponsorBlock Auto-Skip | â€” | Included |
+| Adblocking, Clean Links & Video Ad Neutralization | Yes | Yes |
+| Fokk AI (Summaries, Compare Tabs, Ask Selection) | Yes | Yes |
+| Smart-Cloak, Private Tabs Only & Per-Site Bypass | Yes | Yes |
+| Dual-Hop Mesh, Country Routing & Home-Base PC Relay | — | Yes |
+| Per-Site Country Pinning, Per-Tab Bypass & Device-Wide Mesh | — | Yes |
+| YouTube SponsorBlock Auto-Skip | — | Yes |
 
 ---
 
-## Privacy & Security
+## Privacy
 
-* **Zero Logs & Zero Telemetry:** FokkNox does not collect analytics, browsing history, search queries, or crash telemetry.
-* **On-Device First:** Adblocking, history, bookmarks, downloads, and Sovereign Vault credentials stay locally on your device.
-* **Hardened Releases:** Android release APKs are compiled with R8 optimization and obfuscation (`isDebuggable = false`).
+FokkNox has no analytics, no telemetry, and no account requirement. History, bookmarks, downloads, and Sovereign Vault credentials stay on your device. See [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md) for details.
 
-Read full details in [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md).
+## Feedback
 
----
-
-## Feedback & Community
-
-* **Bug Reports:** [Open a Bug Report](https://github.com/fokk-labs/fokknox/issues/new?template=bug_report.yml)
-* **Feature Requests:** [Request a Feature](https://github.com/fokk-labs/fokknox/issues/new?template=feature_request.yml)
-* **Releases & Changelogs:** [GitHub Releases](https://github.com/fokk-labs/fokknox/releases)
-
----
-
-<div align="center">
-  <sub>Built by <strong>Fokk Labs</strong> Â· Independent Privacy Engineering</sub>
-</div>
-
+Found a bug or have a suggestion? [Open an issue](https://github.com/fokk-labs/fokknox/issues/new/choose).
