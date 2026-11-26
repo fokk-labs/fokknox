@@ -1,0 +1,6 @@
+{
+    "changelog": "FokkNox Browser v3.2.7: Restructured Fokk Mesh UI with clear Free/Pro badges, improved AI formatting & Ask Fokk AI text-selection action, R8-hardened release builds, and browser stability fixes.",
+    "versionCode": 327,
+    "versionName": "3.2.7",
+    "downloadUrl": "https://github.com/fokk-labs/fokknox/releases/download/v3.2.7/app-release.apk"
+}

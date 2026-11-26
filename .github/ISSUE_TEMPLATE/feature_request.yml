@@ -1,0 +1,22 @@
+name: Feature Request
+description: Suggest a new capability or improvement for FokkNox Browser
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - Desktop
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: Describe the feature and how it would improve your browsing workflow.
+    validations:
+      required: true
