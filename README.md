@@ -10,7 +10,7 @@ A fast, private browser for Android and Desktop with built-in adblocking, encryp
 [![Android](https://img.shields.io/badge/Android-8.0%2B-34D399?style=flat-square)](https://github.com/fokk-labs/fokknox/releases/latest)
 [![Desktop](https://img.shields.io/badge/Desktop-Win%20%7C%20Linux%20%7C%20macOS-818CF8?style=flat-square)](https://github.com/fokk-labs/fokknox/releases/latest)
 
-[Download](https://github.com/fokk-labs/fokknox/releases/latest) · [Features](FEATURES.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Report a Bug](https://github.com/fokk-labs/fokknox/issues/new/choose)
+[Download](https://github.com/fokk-labs/fokknox/releases/latest) · [Features](FEATURES.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [License](LICENSE) · [Report a Bug](https://github.com/fokk-labs/fokknox/issues/new/choose)
 
 </div>
 
