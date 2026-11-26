@@ -1,4 +1,7 @@
-﻿<div align="center">
+<img width="1254" height="1254" alt="550127be-b076-46a1-a41d-39488dc0e9e8" src="https://github.com/user-attachments/assets/d44ccc57-0e48-4db9-b497-cbec324ce944" />
+
+ 
+ <div align="center">
 
 # FokkNox Browser
 
