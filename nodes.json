@@ -1,66 +1,108 @@
 {
   "version": 2,
-  "updated_at": "2026-11-28T23:24:45.880178+00:00",
+  "updated_at": "2026-11-29T05:46:48.785467+00:00",
   "nodes": {
     "US": [
       {
-        "host": "20.98.234.24",
-        "port": 8080,
+        "host": "34.43.46.91",
+        "port": 443,
         "isHttpConnect": true,
         "country": "US",
-        "city": "Boydton",
-        "latencyMs": 84,
+        "city": "Council Bluffs",
+        "latencyMs": 294,
         "supportsDualHop": false
       },
       {
-        "host": "69.55.49.177",
-        "port": 38182,
-        "isHttpConnect": false,
+        "host": "34.43.46.91",
+        "port": 80,
+        "isHttpConnect": true,
         "country": "US",
-        "city": "North Bergen",
-        "latencyMs": 454,
+        "city": "Council Bluffs",
+        "latencyMs": 471,
         "supportsDualHop": false
       }
     ],
-    "DE": [
+    "MX": [
       {
-        "host": "103.237.102.191",
-        "port": 11111,
+        "host": "45.174.76.182",
+        "port": 999,
         "isHttpConnect": true,
-        "country": "DE",
-        "city": "Frankfurt am Main",
-        "latencyMs": 543,
+        "country": "MX",
+        "city": "Chihuahua",
+        "latencyMs": 365,
         "supportsDualHop": false
       }
     ],
-    "FR": [
+    "FI": [
       {
-        "host": "173.212.207.102",
-        "port": 1214,
+        "host": "65.109.184.151",
+        "port": 8443,
         "isHttpConnect": true,
-        "country": "FR",
-        "city": "Lauterbourg",
-        "latencyMs": 564,
+        "country": "FI",
+        "city": "Helsinki",
+        "latencyMs": 787,
+        "supportsDualHop": false
+      }
+    ],
+    "GB": [
+      {
+        "host": "157.90.113.23",
+        "port": 9052,
+        "isHttpConnect": false,
+        "country": "GB",
+        "city": "Maidenhead",
+        "latencyMs": 933,
+        "supportsDualHop": true
+      }
+    ],
+    "PE": [
+      {
+        "host": "190.237.238.1",
+        "port": 999,
+        "isHttpConnect": true,
+        "country": "PE",
+        "city": "Paij\u00e1n",
+        "latencyMs": 1086,
+        "supportsDualHop": false
+      }
+    ],
+    "NL": [
+      {
+        "host": "5.78.181.0",
+        "port": 9052,
+        "isHttpConnect": false,
+        "country": "NL",
+        "city": "Mainz",
+        "latencyMs": 1101,
         "supportsDualHop": false
       }
     ],
     "HK": [
+      {
+        "host": "34.96.238.40",
+        "port": 8080,
+        "isHttpConnect": true,
+        "country": "HK",
+        "city": "Hong Kong",
+        "latencyMs": 1108,
+        "supportsDualHop": false
+      },
+      {
+        "host": "165.154.7.156",
+        "port": 8888,
+        "isHttpConnect": true,
+        "country": "HK",
+        "city": "Hong Kong",
+        "latencyMs": 1309,
+        "supportsDualHop": false
+      },
       {
         "host": "43.161.205.36",
         "port": 80,
         "isHttpConnect": true,
         "country": "HK",
         "city": "Hong Kong",
-        "latencyMs": 1167,
-        "supportsDualHop": false
-      },
-      {
-        "host": "154.92.133.66",
-        "port": 8080,
-        "isHttpConnect": true,
-        "country": "HK",
-        "city": "Hong Kong",
-        "latencyMs": 1231,
+        "latencyMs": 1473,
         "supportsDualHop": false
       },
       {
@@ -69,19 +111,8 @@
         "isHttpConnect": false,
         "country": "HK",
         "city": "Hong Kong",
-        "latencyMs": 2003,
+        "latencyMs": 1584,
         "supportsDualHop": true
-      }
-    ],
-    "IN": [
-      {
-        "host": "20.235.56.94",
-        "port": 8080,
-        "isHttpConnect": true,
-        "country": "IN",
-        "city": "Chennai",
-        "latencyMs": 1205,
-        "supportsDualHop": false
       }
     ],
     "SG": [
@@ -91,67 +122,60 @@
         "isHttpConnect": true,
         "country": "SG",
         "city": "Singapore",
-        "latencyMs": 1296,
+        "latencyMs": 1155,
         "supportsDualHop": false
       }
     ],
-    "JP": [
+    "NO": [
       {
-        "host": "101.36.104.239",
-        "port": 10808,
+        "host": "49.13.22.249",
+        "port": 10805,
         "isHttpConnect": false,
-        "country": "JP",
-        "city": "Tokyo",
-        "latencyMs": 1655,
-        "supportsDualHop": false
-      },
-      {
-        "host": "45.43.60.220",
-        "port": 8080,
-        "isHttpConnect": true,
-        "country": "JP",
-        "city": "Tokyo",
-        "latencyMs": 1724,
-        "supportsDualHop": false
+        "country": "NO",
+        "city": "Frankfurt",
+        "latencyMs": 1786,
+        "supportsDualHop": true
       }
     ],
     "VN": [
       {
-        "host": "116.104.52.124",
-        "port": 1093,
+        "host": "171.253.90.204",
+        "port": 1079,
         "isHttpConnect": false,
         "country": "VN",
         "city": "Hanoi",
-        "latencyMs": 1958,
-        "supportsDualHop": true
-      },
-      {
-        "host": "42.112.14.230",
-        "port": 2073,
-        "isHttpConnect": true,
-        "country": "VN",
-        "city": "Haiphong",
-        "latencyMs": 2236,
+        "latencyMs": 1942,
         "supportsDualHop": false
       },
       {
-        "host": "27.69.70.18",
-        "port": 2090,
-        "isHttpConnect": true,
+        "host": "58.187.97.254",
+        "port": 1060,
+        "isHttpConnect": false,
         "country": "VN",
-        "city": "Thanh H\u00f3a",
-        "latencyMs": 2519,
+        "city": "Hanoi",
+        "latencyMs": 2075,
         "supportsDualHop": false
       }
     ],
-    "AU": [
+    "AE": [
       {
-        "host": "210.8.69.103",
-        "port": 808,
-        "isHttpConnect": true,
-        "country": "AU",
-        "city": "Adelaide",
-        "latencyMs": 2549,
+        "host": "111.119.162.248",
+        "port": 10921,
+        "isHttpConnect": false,
+        "country": "AE",
+        "city": "Dubai",
+        "latencyMs": 1954,
+        "supportsDualHop": true
+      }
+    ],
+    "JP": [
+      {
+        "host": "101.36.104.46",
+        "port": 10808,
+        "isHttpConnect": false,
+        "country": "JP",
+        "city": "Osaka",
+        "latencyMs": 1972,
         "supportsDualHop": false
       }
     ]
