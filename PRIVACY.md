@@ -24,3 +24,7 @@ ondwave connects to the network only when you use a feature that needs it:
 ## 4. Device-Wide Veil (Android VpnService)
 
 When you enable **Device-Wide Veil**, ondwave uses Android's `VpnService` to make a local encrypted tunnel for DNS tracker blocking and optional ondwave Veil routing. No traffic is logged or inspected by Fokk Labs.
+
+---
+
+Website: [ondwave.com](https://ondwave.com)
