@@ -1,30 +1,39 @@
-# FokkNox Browser — Full Feature Guide
+# ondwave — Feature Guide
 
-## Fokk AI
-- **Page & Video Summaries:** Summarize long articles, documentation, and YouTube videos directly from the command bar or menu.
-- **Compare Open Tabs:** Select 2–5 open tabs or an entire Tab Group to synthesize differences, pros/cons, prices, or key claims side-by-side.
-- **Smart Extract:** Dedicated one-tap chips to pull **Pricing**, **Specs**, **Dates**, and **Action Items** into structured cards.
-- **Ask Fokk AI (Text Selection):** Highlight any text on a webpage and tap **Ask Fokk AI** on the floating selection bar for instant context-aware explanations.
-- **Citation Trust Badges:** Cross-source consistency checks display primary-source vs. commentary indicators next to numbered citations.
+## Oryn AI
 
-## Fokk Mesh
-- **Smart-Cloak (Free):** Encrypts DNS lookups via DoH and protects TLS SNI handshakes without routing video/download bandwidth through slower remote relays.
-- **Dual-Hop Mesh (Pro):** Routes browser traffic across two separate encrypted hops for IP masking and regional switching.
-- **Oblivious Edge & Home-Base (Pro):** Connect via edge relays or pair your own desktop PC as a private Home-Base exit node.
-- **Site & Tab Rules:**
-  - **Bypass Mesh for Site (Free):** Keep banking, local streaming, or trusted portals direct automatically.
-  - **Pin Country for Site (Pro):** Always route a specific domain through a chosen country (`US`, `GB`, `DE`, `NL`, `SG`, `JP`, `CH`).
-  - **Bypass Mesh on This Tab (Pro):** Temporarily bypass Mesh for the current tab only.
-- **Diagnostics:** One-tap **Rotate Circuit**, live latency & Kill Switch status pill, and **Verify Exit IP** comparison against your direct connection.
+* **Page and video summaries:** Summarize long articles, docs, and videos from the command bar.
+* **Compare open tabs:** Compare 2 to 5 open tabs or a tab group. See differences, prices, and key claims side by side.
+* **Smart Extract:** One-tap cards for prices, specs, dates, and action items.
+* **Ask about selected text:** Highlight text on a page and ask Oryn AI to explain it.
+* **Vision and memory (Pro):** Understand images and scenes, and recall your saved pages.
+* **Source audits:** Fact-check claims with citation trust badges and 3-layer source audits.
 
-## Privacy, Vault & Extensions
-- **Sovereign Vault:** Store logins and TOTP 2FA codes encrypted on-device with biometric unlock.
-- **Tab Group & Private Tab Lock:** Lock sensitive Tab Groups (e.g., Finance, Work) behind fingerprint/PIN.
-- **Curated Userscript Store:** Browse and enable popular userscripts with per-site toggles in the browser menu.
-- **Clean Link Copy:** Strip tracking query parameters before copying or sharing URLs.
+## ondwave Veil
 
-## Media, Sports & Offline Productivity
-- **Listen Later Queue:** Queue saved offline articles for sequential screen-off Text-to-Speech playback.
-- **Live Sports Pin Bar:** Pin live Football or Cricket matches to a compact floating score bar at the top of the browser.
-- **Price / Change Watcher:** Monitor pages for price drops or content changes and get notified.
-- **Downloads Manager:** Full-screen download manager with chunked HTTP Range resume, speed/ETA tracking, and notification controls.
+* **Smart-Cloak (free):** Encrypts DNS with DoH and protects TLS handshakes at full speed.
+* **ondwave Veil:** Private routing with Veil Auto, signed routes, dual-hop, and Home-Base desktop relay.
+* **Site and tab rules:** Bypass Veil for trusted sites, pin a country per site, and bypass Veil on one tab.
+* **Diagnostics:** Rotate routes, see latency, and check the exit IP.
+
+## ondwave Epoch and Pulse
+
+* **Offline snapshots:** Save pages with images and read them without a network.
+* **Page monitors:** Watch pages for changes and get alerts.
+* **Ask My Memory:** Ask Oryn AI about pages you saved.
+* **Pulse:** See third-party connections per page and block them.
+
+## ondwave Halo
+
+* **Live perimeter glow:** Follows video and music, beats, and artwork.
+* **Theater warmth:** 2700K OLED warmth.
+* **Beat input:** Tap-to-beat tempo and microphone beat input.
+* **Scene AI:** One-tap scene understanding in fullscreen.
+
+## Privacy, Vault, and Media
+
+* **AdShield:** Blocks ads, trackers, pop-ups, and banners on your device with adblock-rust.
+* **Private tabs:** Separate process and folder. Fingerprint and WebRTC leak protection.
+* **Privacy Vault:** Logins and TOTP 2FA codes encrypted on your device with biometric unlock.
+* **Media Hub:** Background audio and video, lock-screen controls, WebTorrent, and Offline Stream and Audio Vault.
+* **Tools:** Dual split screen, Read Aloud, userscripts, Live Sports bar, price watcher, downloads with resume, and more.
