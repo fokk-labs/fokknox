@@ -18,7 +18,7 @@ ondwave connects to the network only when you use a feature that needs it:
 
 - **Web browsing:** Connects to the sites you visit, or through your selected ondwave Veil or Smart-Cloak route.
 - **Oryn AI:** Sends only the query and page context needed to answer you.
-- **Update checks:** Checks `version.json` and public release metadata on `github.com/fokk-labs/fokknox` for new versions.
+- **Update checks:** Checks `version.json` and public release metadata on `github.com/fokk-labs/ondwave` for new versions.
 - **Live Sports / node manifest:** Fetches public score feeds or signed relay manifests when enabled.
 
 ## 4. Device-Wide Veil (Android VpnService)

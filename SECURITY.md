@@ -14,7 +14,7 @@ Security fixes are released for the latest stable version of **ondwave** (Androi
 If you discover a security vulnerability in ondwave (such as a WebView bridge bypass, DNS/IP leak, or encryption issue), please **do not** open a public issue with exploit details.
 
 Instead, report it privately via **GitHub Security Advisories**:
-- Go to `https://github.com/fokk-labs/fokknox/security/advisories/new`
+- Go to `https://github.com/fokk-labs/ondwave/security/advisories/new`
 
 Please include:
 1. Platform and app version (e.g., Android `v3.2.25` or Desktop `v1.3.x`)
