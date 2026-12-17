@@ -22,3 +22,7 @@ Please include:
 3. Expected vs. actual behavior
 
 We aim to acknowledge reports within 48 hours and ship fixes promptly.
+
+---
+
+Website: [ondwave.com](https://ondwave.com)
