@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Security fixes are released for the latest stable version of **FokkNox Browser** (Android and Desktop).
+Security fixes are released for the latest stable version of **ondwave** (Android and Desktop).
 
 | Platform | Supported Version |
 | :--- | :--- |
@@ -11,13 +11,13 @@ Security fixes are released for the latest stable version of **FokkNox Browser**
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in FokkNox Browser (such as a WebView bridge bypass, DNS/IP leak, or encryption issue), please **do not** open a public issue with exploit details.
+If you discover a security vulnerability in ondwave (such as a WebView bridge bypass, DNS/IP leak, or encryption issue), please **do not** open a public issue with exploit details.
 
 Instead, report it privately via **GitHub Security Advisories**:
 - Go to `https://github.com/fokk-labs/fokknox/security/advisories/new`
 
 Please include:
-1. Platform and app version (e.g., Android `v3.2.7` or Desktop `v1.3.x`)
+1. Platform and app version (e.g., Android `v3.2.25` or Desktop `v1.3.x`)
 2. Steps to reproduce or proof of concept
 3. Expected vs. actual behavior
 
